@@ -7,4 +7,4 @@
 
 加速链接：https://cdn.jsdelivr.net/gh/LoreHan64/DirectAPI@release/DIRECT.txt
 
-GitHub 链接：https://raw.githubusercontent.com/LoreHan64/DirectAPI/release/direct.txt
+GitHub 链接：https://raw.githubusercontent.com/LoreHan64/DirectAPI/release/DIRECT.txt
