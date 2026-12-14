@@ -1,0 +1,7 @@
+payload:
+  - 'api.jiuzhan.top'
+  - 'foxrouter.org'
+  - 'zl-console-wiregpt.originraft.com'
+  - 'pianyitoken.top'
+  - 'api.ideastead.com'
+  - 'foxapi.xin'
